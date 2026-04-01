@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme {
+  --font-tajawal: "Tajawal", sans-serif;
+  --font-cinzel: "Cinzel", serif;
+}
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    background: #050402;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: hidden;
+    font-family: var(--font-tajawal);
+  }
+}
+
+#dlg {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 860px;
+  max-width: 96vw;
+  background: rgba(6, 4, 2, 0.97);
+  border: 1.5px solid #aa770033;
+  border-radius: 14px;
+  padding: 16px 22px 14px;
+  display: none;
+  direction: rtl;
+  z-index: 10;
+}
+
+#dlg.on {
+  display: block;
+}
+
+#dlg-speaker {
+  font-weight: 900;
+  font-size: 1rem;
+  color: #ffcc44;
+  margin-bottom: 7px;
+}
+
+#dlg-body {
+  color: #e8d5a0;
+  font-size: 0.88rem;
+  line-height: 1.85;
+  min-height: 44px;
+  max-height: 140px;
+  overflow-y: auto;
+}
+
+#dlg-body::-webkit-scrollbar {
+  width: 3px;
+}
+
+#dlg-body::-webkit-scrollbar-thumb {
+  background: #aa770044;
+}
+
+#dlg-opts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.dlg-opt {
+  background: #1a0e06;
+  border: 1px solid #aa770044;
+  border-radius: 6px;
+  padding: 5px 12px;
+  color: #c8a060;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-family: var(--font-tajawal);
+}
+
+.dlg-opt:hover {
+  background: #2a1a0a;
+  border-color: #cc990066;
+}
+
+#dlg-inp-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+#dlg-inp {
+  flex: 1;
+  background: #100a04;
+  border: 1px solid #aa770044;
+  border-radius: 7px;
+  padding: 7px 12px;
+  color: #e8d5a0;
+  font-family: var(--font-tajawal);
+  font-size: 0.85rem;
+  outline: none;
+}
+
+#dlg-send {
+  background: #5a0000;
+  color: #ffcc44;
+  border: none;
+  border-radius: 7px;
+  padding: 7px 16px;
+  cursor: pointer;
+  font-family: var(--font-tajawal);
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+#dlg-send:hover {
+  background: #7a0000;
+}
+
+#dlg-x {
+  position: absolute;
+  top: 10px;
+  left: 14px;
+  background: none;
+  border: none;
+  color: #664422aa;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+#loading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #ffcc44;
+  font-size: 1.2rem;
+  font-family: var(--font-tajawal);
+  display: none;
+}
